@@ -1,0 +1,14 @@
+font of the lettering: Arial (TrueType, pdf.fonttype 42)
+Figure 1 (fig_exchange_v280): the exchange law
+  Markov chain (L = 16): rho = 0.0226  lower 0.3230  upper 0.3561  bound h - h2(rho) = 0.3133
+  Markov chain (L = 16): rho = 0.0338  lower 0.2789  upper 0.3121  bound h - h2(rho) = 0.2561
+  Markov chain (L = 16): rho = 0.0478  lower 0.2329  upper 0.2660  bound h - h2(rho) = 0.1918
+  Markov chain (L = 16): rho = 0.0686  lower 0.1811  upper 0.2143  bound h - h2(rho) = 0.1081
+  check: 1 - h2(0.1) = 0.5310; h2(0.2) = 0.7219
+  wrote fig_exchange_v280.pdf and .png
+Figure 2 (fig_sky_v280): the catalog of the microwave sky
+  catalog for lmax = 500, 1500, 2500; lines at 44.4 bits (six parameter values) and at S = 3462944 bits (compressed source of a public code); check: W(10 muK) = 7.7865e+06, W(1 muK) = 2.8420e+07 for lmax = 2500
+  wrote fig_sky_v280.pdf and .png
+Figure 3 (fig_causal_v280): conformal diagram of flat LambdaCDM
+  eta_0 = 46.1202 Gly, event horizon today = 16.681 Gly, eta_inf = 62.8012 Gly, eta_eps (a = 1e-3) = 0.977045 Gly; condition on Z: chi > 63.7782 Gly; distances between the boundaries: 2.176 and 0.241 Gly (as recorded by r01_v06.py)
+  wrote fig_causal_v280.pdf and .png

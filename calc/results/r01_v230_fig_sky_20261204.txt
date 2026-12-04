@@ -1,0 +1,1 @@
+wrote fig_sky_v230.pdf and .png: catalog for lmax = 500, 1500, 2500; lines at 44.4 bits (six parameter values) and at S = 3462944 bits (compressed source of a public code); check: W(10 muK) = 7.7865e+06, W(1 muK) = 2.8420e+07 for lmax = 2500

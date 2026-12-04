@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below and this software."
+title: "Approachable but Unreachable: code and stored outputs"
+type: software
+authors:
+  - family-names: "Chiba"
+    given-names: "Fumito"
+    orcid: "https://orcid.org/0009-0004-3363-0065"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/fchiba002-sys/approachable-but-unreachable"
+date-released: 2026-12-04
+preferred-citation:
+  type: unpublished
+  title: "Approachable but Unreachable: Conditional Limits on Intelligences Embedded in the Universe"
+  authors:
+    - family-names: "Chiba"
+      given-names: "Fumito"
+      orcid: "https://orcid.org/0009-0004-3363-0065"
+  year: 2026
+  notes: "Manuscript"

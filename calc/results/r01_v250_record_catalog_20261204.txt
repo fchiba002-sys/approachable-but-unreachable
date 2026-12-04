@@ -1,0 +1,58 @@
+Inputs: best-fit spectrum of the Planck 2018 release (sha256 checked); n = 6254997, m = 2499, log2 n = 22.5766; S = 3462944 bits; 5.5 m log2 n = 310304 bits; rms of the model sky in the band = 112.48 muK
+
+R-0  Channels (Planck 2018 results I, Table 4): FWHM [arcmin], noise level [muK deg] -> N [muK^2 sr], rms of the noise in 2 <= l <= 2500 [muK], b_l^2 at l = 1000, 2000, 2500
+      30 GHz: FWHM 32.29, level 2.50 (150.0 muK arcmin) -> N = 1.9039e-03, noise rms =  30.78; b^2 = 0.0000, 2.2259e-28, 6.2705e-44
+      44 GHz: FWHM 27.94, level 2.70 (162.0 muK arcmin) -> N = 2.2207e-03, noise rms =  33.25; b^2 = 0.0000, 1.9777e-21, 4.5027e-33
+      70 GHz: FWHM 13.08, level 3.50 (210.0 muK arcmin) -> N = 3.7316e-03, noise rms =  43.10; b^2 = 0.0733, 2.9009e-05, 8.1454e-08
+     100 GHz: FWHM  9.66, level 1.29 (77.4 muK arcmin) -> N = 5.0691e-04, noise rms =  15.88; b^2 = 0.2404, 3.3507e-03, 1.3596e-04
+     143 GHz: FWHM  7.22, level 0.55 (33.0 muK arcmin) -> N = 9.2147e-05, noise rms =   6.77; b^2 = 0.4510, 4.1445e-02, 6.9187e-03
+     217 GHz: FWHM  4.90, level 0.78 (46.8 muK arcmin) -> N = 1.8533e-04, noise rms =   9.60; b^2 = 0.6930, 2.3079e-01, 1.0119e-01
+     353 GHz: FWHM  4.92, level 2.56 (153.6 muK arcmin) -> N = 1.9963e-03, noise rms =  31.52; b^2 = 0.6909, 2.2804e-01, 9.9309e-02
+
+R-1  The record of one channel: V_l = b_l^2 C_l + N (Theorem 9 applies as it stands)
+     100 GHz: rms of the record 105.72 muK; noise rms 15.885 muK
+        catalog of the record [bits] at map errors 30: 6.8849e+05, 20: 1.7558e+06, 15: 3.7397e+06, 10: 7.3987e+06, 5: 1.3654e+07, 3: 1.8263e+07, 1: 2.8177e+07
+        at the noise level (map error 15.885 muK): 3.222654e+06 bits = mutual information I = 3.222654e+06 (equal by the formula; checked)
+        ratio I / S = 0.931; (I - 5.5 m log2 n) / S = 0.841; per-group count at the noise level 122.7 bits (5.5 log2 n = 124.2), total 306623 bits
+        below the noise level: catalog = I + (n/2) log2(N/D); at 1 muK: 2.8177e+07 = 3.2227e+06 + 2.4955e+07 bits of noise (one more bit per coefficient, 6254997 bits, for each halving of the error)
+        W_rec - 5.5 m log2 n exceeds S below 14.94 muK and 2 S below 10.18 muK
+     143 GHz: rms of the record 107.35 muK; noise rms 6.772 muK
+        catalog of the record [bits] at map errors 30: 7.5386e+05, 20: 1.5662e+06, 15: 2.4258e+06, 10: 4.2240e+06, 5: 9.8130e+06, 3: 1.4423e+07, 1: 2.4337e+07
+        at the noise level (map error 6.772 muK): 7.074867e+06 bits = mutual information I = 7.074867e+06 (equal by the formula; checked)
+        ratio I / S = 2.043; (I - 5.5 m log2 n) / S = 1.953; per-group count at the noise level 121.5 bits (5.5 log2 n = 124.2), total 303549 bits
+        below the noise level: catalog = I + (n/2) log2(N/D); at 1 muK: 2.4337e+07 = 7.0749e+06 + 1.7262e+07 bits of noise (one more bit per coefficient, 6254997 bits, for each halving of the error)
+        W_rec - 5.5 m log2 n exceeds S below 10.89 muK and 2 S below 6.65 muK
+     217 GHz: rms of the record 109.98 muK; noise rms 9.605 muK
+        catalog of the record [bits] at map errors 30: 1.0804e+06, 20: 2.3699e+06, 15: 3.8016e+06, 10: 6.8724e+06, 5: 1.3127e+07, 3: 1.7737e+07, 1: 2.7651e+07
+        at the noise level (map error 9.605 muK): 7.236279e+06 bits = mutual information I = 7.236279e+06 (equal by the formula; checked)
+        ratio I / S = 2.090; (I - 5.5 m log2 n) / S = 2.000; per-group count at the noise level 122.0 bits (5.5 log2 n = 124.2), total 304809 bits
+        below the noise level: catalog = I + (n/2) log2(N/D); at 1 muK: 2.7651e+07 = 7.2363e+06 + 2.0415e+07 bits of noise (one more bit per coefficient, 6254997 bits, for each halving of the error)
+        W_rec - 5.5 m log2 n exceeds S below 15.07 muK and 2 S below 9.60 muK
+
+R-2  The three channels together (100, 143, 217 GHz), co-added with inverse-noise weights, in units of the co-added noise
+     I_3 = sum (2l+1)(1/2) log2(1 + C_l/N_eff,l) = 9.003736e+06 bits = 1.439 bits per coefficient
+     split over l: 2-500: 1.4602e+06 bits (5.82 per coefficient); 501-1000: 2.9870e+06 bits (3.98 per coefficient); 1001-1500: 2.8378e+06 bits (2.27 per coefficient); 1501-2000: 1.4077e+06 bits (0.80 per coefficient); 2001-2500: 3.1101e+05 bits (0.14 per coefficient)
+     C_l falls below N_eff,l at l = 1884; C_l/N_eff,l at l = 2, 500, 1000, 1500, 2000, 2500: 1.94e+07, 932, 60.7, 8.18, 0.618, 0.049
+     the record fixes the map of these multipoles to an rms error of 8.96 muK (posterior variance); the catalog of the model sky at that rms error (reverse water-filling) is 8.6929e+06 bits <= I_3
+     ratios: I_3 / S = 2.600; counted error terms in noise units: 128.2 bits per group (5.68 log2 n), total 320300 bits = 3.6% of I_3; (I_3 - terms) / S = 2.508
+
+R-3  The counted error terms per group, 5 log2 n + (1/2) log2(n Delta) + 4 bits (checked against the numbers of Appendix C for the model sky)
+     noise units, Delta = 1: 128.17 bits = 5.677 log2 n; total 320300 bits (the paper's 5.5 m log2 n = 310304)
+     100 GHz in muK at the noise level: 122.70 bits = 5.435 log2 n
+     143 GHz in muK at the noise level: 121.47 bits = 5.380 log2 n
+     217 GHz in muK at the noise level: 121.97 bits = 5.403 log2 n
+
+R-4  Dependence on the idealization (mutual information, bits; ratio to S)
+     100 GHz alone: 3.2227e+06 (0.931 S; -64.2% against the number used)
+     143 GHz alone: 7.0749e+06 (2.043 S; -21.4% against the number used)
+     217 GHz alone: 7.2363e+06 (2.090 S; -19.6% against the number used)
+     143 + 217: 8.9077e+06 (2.572 S; -1.1% against the number used)
+     100 + 143 + 217 (the number used): 9.0037e+06 (2.600 S; +0.0% against the number used)
+     seven channels, 30 to 353 GHz: 9.1381e+06 (2.639 S; +1.5% against the number used)
+     three channels, noise levels 10% higher: 8.5072e+06 (2.457 S; -5.5% against the number used)
+     three channels, noise levels 10% lower: 9.5745e+06 (2.765 S; +6.3% against the number used)
+     three channels, with a pixel window (Gaussian stand-in, side 1.72 arcmin): 8.8918e+06 (2.568 S; -1.2% against the number used)
+     three channels, lmax = 2000: 8.6927e+06 (2.510 S; -3.5% against the number used)
+     three channels, lmax = 2508 (end of the file): 9.0051e+06 (2.600 S; +0.0% against the number used)
+     pixel side 1.718 arcmin; window b_pix^2 at l = 2500: 0.878
+     multipoles 2501 to 20000, if C_l <= C_2500 = 7.891e-05 muK^2: at most 8.906e+04 bits more (1.0% of I_3)

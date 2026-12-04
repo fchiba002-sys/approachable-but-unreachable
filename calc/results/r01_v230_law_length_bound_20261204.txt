@@ -1,0 +1,41 @@
+L-1  Length of a compressed copy of the source of a public Boltzmann code
+     archives: CAMB-2.0.5.tar.gz (15965720 bytes), forutils-1.1.3.tar.gz (74293 bytes); hashes as recorded
+     compiled Fortran files of CAMB: 34 (1405038 bytes); Makefiles: 2 (11774 bytes)
+     forutils: 25 source files and Makefiles (372100 bytes); not counted there: ['.devcontainer/Dockerfile', '.devcontainer/devcontainer-lock.json', '.devcontainer/devcontainer.json', '.github/workflows/ci.yml', '.gitignore', '.travis.yml', 'ForUtils.vfproj', 'LICENSE', 'Readme.rst', 'tests/ForUtils.sln', 'tests/UnitTests.vfproj', 'tests/run_tests.sh']
+     data files in fortran/: [('fortran/HighLExtrapTemplate_lenspotentialCls.dat', 895991)]
+     other files at the top of fortran/ (only in set (c)): [('fortran/cosmorec.f90', 8482), ('fortran/hyrec.f90', 4773), ('fortran/readme.html', 94616), ('fortran/tester.f90', 1919)]
+     not counted from fortran/: ['fortran/tests/CAMB_test_files.py', 'fortran/tests/bjl_recurrence_validation.f90', 'fortran/tests/phi_olver_gate_validation.f90', 'fortran/tests/run_tests.py']
+     parameter file: inifiles/planck_2018.ini (11764 bytes)
+     set (a): 62 files, 1802666 bytes in one stream, 48087 lines of Fortran; compressed: xz 319900 bytes, bzip2 339913 bytes, zlib 394711 bytes; smallest: xz, 2559200 bits = 2.559 x 10^6 bits
+     set (b): 63 files, 2698713 bytes in one stream, 48087 lines of Fortran; compressed: xz 432868 bytes, bzip2 537603 bytes, zlib 616231 bytes; smallest: xz, 3462944 bits = 3.463 x 10^6 bits
+     set (c): 67 files, 2808602 bytes in one stream, 48546 lines of Fortran; compressed: xz 453152 bytes, bzip2 557843 bytes, zlib 642438 bytes; smallest: xz, 3625216 bits = 3.625 x 10^6 bits
+     bound used in the paper (set (b)): S = 3462944 bits = 3.46 x 10^6 bits
+L-1b forutils: 12 of the 25 files belong to its unit tests (1334 lines of Fortran): ['forutils/tests/Makefile', 'forutils/tests/ObjectLists_tests.f90', 'forutils/tests/array_tests.f90', 'forutils/tests/file_tests.f90', 'forutils/tests/inifile_tests.f90', 'forutils/tests/interpolation_tests.f90', 'forutils/tests/matrix_tests.f90', 'forutils/tests/misc_tests.f90', 'forutils/tests/rand_tests.f90', 'forutils/tests/ranges_tests.f90', 'forutils/tests/run_tests.f90', 'forutils/tests/string_tests.f90']
+     set (b) without them: 51 files, 2658585 bytes in one stream; compressed: xz 426116 bytes, bzip2 530496 bytes, zlib 607939 bytes; xz: 3408928 bits = 3.409 x 10^6 bits
+
+L-2  Catalog of the model sky (n = 6254997, m = 2499); error terms of the lower bound without the deficiency: 5.5 m log2 n = 310304 bits
+     error  30.0 muK: catalog W = 1.484e+06 bits; lower bound W - terms = 1.173e+06 bits; (W - terms) / S = 0.34; (W - terms - S) / S = -0.66
+     error  20.0 muK: catalog W = 3.161e+06 bits; lower bound W - terms = 2.851e+06 bits; (W - terms) / S = 0.82; (W - terms - S) / S = -0.18
+     error  15.0 muK: catalog W = 4.812e+06 bits; lower bound W - terms = 4.501e+06 bits; (W - terms) / S = 1.30; (W - terms - S) / S = 0.30
+     error  10.0 muK: catalog W = 7.786e+06 bits; lower bound W - terms = 7.476e+06 bits; (W - terms) / S = 2.16; (W - terms - S) / S = 1.16
+     error   5.0 muK: catalog W = 1.39e+07 bits; lower bound W - terms = 1.359e+07 bits; (W - terms) / S = 3.92; (W - terms - S) / S = 2.92
+     error   3.0 muK: catalog W = 1.851e+07 bits; lower bound W - terms = 1.82e+07 bits; (W - terms) / S = 5.25; (W - terms - S) / S = 4.25
+     error   1.0 muK: catalog W = 2.842e+07 bits; lower bound W - terms = 2.811e+07 bits; (W - terms) / S = 8.12; (W - terms - S) / S = 7.12
+
+L-3  Errors below which the lower bound on every description exceeds the bound on the law
+     set (b), S = 3.463 x 10^6 bits: W - terms > S for errors below 17.81 muK; W - terms > 2 S for errors below 10.71 muK
+     set (a), S = 2.559 x 10^6 bits: W - terms > S for errors below 21.24 muK; W - terms > 2 S for errors below 13.67 muK
+     set (c), S = 3.625 x 10^6 bits: W - terms > S for errors below 17.31 muK; W - terms > 2 S for errors below 10.28 muK
+
+L-4  Tail of the deficiency under the measure: probability that it exceeds k bits is at most 2^-k
+     probability at most 1e-06 for k = 20 bits (2^-20 = 9.54e-07)
+     probability at most 1e-09 for k = 30 bits (2^-30 = 9.31e-10)
+     probability at most 1e-12 for k = 40 bits (2^-40 = 9.09e-13)
+
+L-5  Change of the catalog at a fixed error when all variances are multiplied by 1 + delta
+     delta = 0.001: error 10.0 muK: +4047 bits (+0.052% of the catalog; 0.013 of the error terms)
+     delta = 0.001: error  1.0 muK: +4510 bits (+0.016% of the catalog; 0.015 of the error terms)
+     delta = 0.0064: error 10.0 muK: +2.585e+04 bits (+0.332% of the catalog; 0.083 of the error terms)
+     delta = 0.0064: error  1.0 muK: +2.878e+04 bits (+0.101% of the catalog; 0.093 of the error terms)
+     delta = 0.01: error 10.0 muK: +4.033e+04 bits (+0.518% of the catalog; 0.130 of the error terms)
+     delta = 0.01: error  1.0 muK: +4.49e+04 bits (+0.158% of the catalog; 0.145 of the error terms)

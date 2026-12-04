@@ -1,0 +1,19 @@
+E-1  n = 6254997, m = 2499, log2 n = 22.577, 5.5 log2 n = 124.17 bits per group, 5.5 m log2 n = 3.1030e+05 bits
+     e = 30.0 muK: n Delta =   11309.7 muK^2; beta_j: 119.6 (+1) bits; per group at most 122.6 bits; total 3.0642e+05 bits = 0.2065 of the catalog (1.4837e+06); 5.5 m log2 n is 0.2091 of the catalog
+     e = 10.0 muK: n Delta =    1256.6 muK^2; beta_j: 118.0 (+1) bits; per group at most 121.0 bits; total 3.0246e+05 bits = 0.0388 of the catalog (7.7865e+06); 5.5 m log2 n is 0.0399 of the catalog
+     e =  3.0 muK: n Delta =     113.1 muK^2; beta_j: 116.3 (+1) bits; per group at most 119.3 bits; total 2.9811e+05 bits = 0.0161 of the catalog (1.8507e+07); 5.5 m log2 n is 0.0168 of the catalog
+     e =  1.0 muK: n Delta =      12.6 muK^2; beta_j: 114.7 (+1) bits; per group at most 117.7 bits; total 2.9415e+05 bits = 0.0104 of the catalog (2.8420e+07); 5.5 m log2 n is 0.0109 of the catalog
+E-1b (form used in v2.2) per group: beta_j at most 5 log2 n + (1/2) log2(n Delta) + 2 bits, plus two bits
+     e = 30.0 muK: beta_j at most 121.6 bits (exact width for Delta itself: 120); per group at most 123.6 bits; slack to 5.5 log2 n: 0.56 bits per group, 1389 bits in all
+     e = 10.0 muK: beta_j at most 120.0 bits (exact width for Delta itself: 119); per group at most 122.0 bits; slack to 5.5 log2 n: 2.14 bits per group, 5349 bits in all
+     e =  3.0 muK: beta_j at most 118.3 bits (exact width for Delta itself: 117); per group at most 120.3 bits; slack to 5.5 log2 n: 3.88 bits per group, 9690 bits in all
+     e =  1.0 muK: beta_j at most 116.7 bits (exact width for Delta itself: 115); per group at most 118.7 bits; slack to 5.5 log2 n: 5.46 bits per group, 13651 bits in all
+E-2  n^-3 = 4.086e-21
+E-3  quoted uncertainty of the measured spectrum / full-sky scatter (best-fit D_l sqrt(2/(2l+1)))
+     l =  500: 1.41 (median over l - 50 .. l + 50: 1.41)
+     l = 1000: 1.57 (median over l - 50 .. l + 50: 1.57)
+     l = 1500: 1.99 (median over l - 50 .. l + 50: 1.99)
+     l = 2000: 7.10 (median over l - 50 .. l + 50: 7.10)
+     l = 2500: 69.67 (median over l - 50 .. l + 50: 61.72)
+     largest value for 30 <= l <= 1500: 1.99; median for 30 <= l <= 1500: 1.44
+     for 2 <= l <= 29: smallest 0.52, largest 2.32, median 1.08; largest for 2 <= l <= 1500: 2.32 (at l = 5)

@@ -1,0 +1,24 @@
+{
+ "source": "symmetric Markov chain, flip probability 0.1, L = 16, s = -1.5 nats",
+ "rho": 0.06864477049450948,
+ "entropy_rate": 0.4689955935892812,
+ "R_lower": 0.1810993754587834,
+ "R_upper": 0.214287243628421,
+ "thm7_bound": 0.10814986723908204,
+ "h2_rho_savings_if_independent": 0.3608457263501992,
+ "savings_upper_bound_h_minus_R_lower": 0.2878962181304978,
+ "gap_within_block_bits": 9.27689677290126e-08,
+ "checks": {
+  "L1_uniform_max_abs_err": 2.220446049250313e-16,
+  "iid_0.2_L8_max_abs_err": 2.7755575615628914e-16
+ },
+ "rounded_for_paper": {
+  "rho": 0.0686,
+  "entropy_rate": 0.469,
+  "R_lower": 0.181,
+  "R_upper": 0.214,
+  "thm7_bound": 0.108,
+  "h2_rho": 0.36,
+  "savings_upper": 0.29
+ }
+}

@@ -1,0 +1,1 @@
+wrote fig_sky_v250.pdf and .png: model sky for lmax = 500, 1500, 2500; lines at 44.4 bits and at S = 3462944 bits; idealized record of the 143 GHz channel (circle at its noise level: 6.772 muK, 7.0749e+06 bits); three channels: 9.0037e+06 bits at 8.96 muK; check: W(10 muK) = 7.7865e+06, W(1 muK) = 2.8420e+07 for the model sky, lmax = 2500

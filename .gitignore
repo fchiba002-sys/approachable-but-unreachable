@@ -1,0 +1,64 @@
+
+# --- 秘密・個人の設定 ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*.p12
+*.pfx
+credentials*.json
+client_secret*.json
+token*.json
+.netrc
+.pypirc
+
+# --- AI の設定と記録 ---
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.mcp.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+
+# --- Lean ---
+.lake/
+lake-packages/
+
+# --- LaTeX の作業ファイル ---
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+
+# --- OS とエディタ ---
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+.vscode/
+.idea/
+
+# --- 大きいデータ・結果（必要なら Zenodo やリリースに置く） ---
+# data/raw/
+# results/*.npy
